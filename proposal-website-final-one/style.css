@@ -1,0 +1,25 @@
+:root{color-scheme:dark;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+html,body{height:100%;margin:0}
+body{background:linear-gradient(#050a1f,#102352 65%,#2b3a72) #050a1f;color:#f4f1ff;font-family:Lora,Georgia,serif;text-align:center;overflow:hidden}
+canvas,#scene{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#scene{top:4%;height:56%}
+#moon{animation:glow 4s ease-in-out infinite}
+@keyframes glow{50%{filter:drop-shadow(0 0 22px #ffd98a)}}
+#stars button{position:fixed;background:none;border:0;color:#ffe29a;font-size:2.4rem;cursor:pointer;width:56px;height:56px;margin:-28px;text-shadow:0 0 16px #ffd36a;animation:tw 1.8s ease-in-out infinite}
+#stars button.seen{color:#ff9fc4;text-shadow:0 0 16px #ff6fa5;animation:none}
+@keyframes tw{50%{transform:scale(1.35) rotate(20deg)}}
+main{position:fixed;left:0;right:0;bottom:env(safe-area-inset-bottom,0);height:40%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 20px;overflow-y:auto}
+h1{font:700 clamp(2rem,7vw,3rem) 'Dancing Script',cursive;color:#ffd98a;margin:0 0 6px}
+p{font-size:1.05rem;line-height:1.55;max-width:32em;margin:0 0 14px;animation:in 1s}
+@keyframes in{from{opacity:0;filter:blur(8px)}}
+#b{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+#b button{font:1rem Lora,Georgia,serif;padding:11px 22px;border-radius:30px;border:1.5px solid #ffd98a;background:#0b1536;color:#f4f1ff;cursor:pointer}
+#b button:first-child{background:#ffd98a;color:#0b1536}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+#mute{position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:2;background:#0b1536;color:#ffd98a;border:1px solid #ffd98a;border-radius:20px;padding:6px 14px;cursor:pointer}
+#pic{width:auto;max-height:13vh;border-radius:14px;border:2px solid #ffd98a;margin-bottom:8px;flex:none}
+main{justify-content:safe center}
+h1,#t,#b button{font-family:'Fira Code',Consolas,monospace!important}
+h1{font-size:clamp(1.3rem,5.5vw,2.1rem)!important;color:#5dffa0!important}
+#t{font-size:.95rem}

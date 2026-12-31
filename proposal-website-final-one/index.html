@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Under the same stars</title>
+<meta name="Surprise" content="An animated romantic Sky.">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<svg id="scene" viewBox="0 0 400 400" aria-label="A couple under a crescent moon">
+<path id="moon" fill="#ffd98a" d="M225 40C350 60 390 230 270 320C190 375 100 350 70 300C150 345 270 300 290 210C305 130 275 70 225 40Z"/>
+<g fill="#030617">
+<circle cx="172" cy="150" r="23"/><path d="M160 170Q135 185 135 240L145 400H170L180 300L188 400H208L204 230Q205 185 182 170Z"/>
+<circle cx="220" cy="170" r="20"/><path d="M228 153Q260 170 248 215Q262 240 240 245Q232 220 236 190Z"/><path d="M212 188Q198 210 205 250Q190 330 170 400H310Q260 330 238 250Q245 200 228 188Z"/>
+<path d="M175 195Q200 250 232 235L230 222Q205 230 195 190Z"/>
+</g>
+</svg>
+<div id="stars"></div>
+<main aria-live="polite"><img id="pic" alt="" hidden><h1 id="h"></h1><p id="t"></p><div id="b"></div></main>
+<audio id="music" src="assets/music.mp3" loop preload="auto"></audio>
+<button id="mute">Play music</button>
+<script src="script.js"></script>
+</body>
+</html>
