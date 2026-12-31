@@ -1,5 +1,5 @@
 // Put her name here
-const NAME = "my angel";
+const NAME = "Bably";
 
 const traits=[
  ['Like an angel','You look like an angel who forgot to fly back.'],
